@@ -47,7 +47,7 @@ Processus de conception et fabrication
 	Continuum informationnel
 	Mathématisation inhérente à la logique computationnelle
 
-Espace barré – temps – information 
+## Espace barré – temps – information 
 Siegfried Giedion a écrit un ouvrage stratégique pour des générations d'architectes : Espace – temps -architecture . Dans le chapitre 6, intitulé « La conception « espace-temps » dans l'art, la construction et l'architecture » il expose plusieurs éléments majeurs de sa pensée, telle qu'elle animera et soutiendra par sa solidité théorique les démarches artistiques et architecturales modernes. 
 Notamment il affirme le rôle primordial du « sentiment collectif » d'une époque, rejoignant en cela, sur une autre domaine, et avec d'autres mots, les thèses de Thomas Kuhn  et de Ludwik Fleick  dans le domaine scientifique. 
 « La force et l'influence du sentiment sont beaucoup plus grandes qu'on ne le croit d'habitude (…)  Une grande partie de notre vie affective est conditionnée par des circonstances qui échappent à notre contrôle : elles dépendent du genre d'homme que nous sommes et de l'époque à laquelle nous vivons. » 
@@ -72,7 +72,7 @@ De façon plus générale, les processus d'engendrement peuvent être analysés,
 
 Ce sont parmi les points d'étape que nous proposons pour une approche précise et solide des outils numériques.
 
-Allocation spatiale : 
+## Allocation spatiale : 
 (D:\Stuff\UP6\Paysage\DEA-JPT\Perso\These\HDR\HDR_Maths\IE_MMI Bulletin des séminaires pédagogiques BULLETIN MMI 2)
 
 Les travaux théoriques et les outils informatiques développés sur les problématiques d’allocation spatiale trouvent leurs sources aux Etats Unis  et en France . Notamment les travaux du séminaire de Lyon en 1973 constituent un ensemble d’outils qui ont occupé une alternative aux processus de conception du projet d’architecture puisant à la fois leur fondement sur des approches analytiques : proposer la composition et la localisation d’un ensemble d’activités tout en privilégiant leur relations respectives exprimées par une matrice symétrique de proximité et leurs surfaces ; des approches critiques questionnant la pertinence des données alimentant ces algorithmes ; des approches heuristiques questionnant des mécanismes d’expérimentation alors peu explorées et enfin une tentative de mise en abyme de l’ancienneté du problème d’allocation spatiale .      
